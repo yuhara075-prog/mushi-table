@@ -1,0 +1,16 @@
+{
+  "name": "mushi-table",
+  "version": "0.1.0",
+  "private": true,
+  "description": "非公式・スマホ向けカード対戦卓（友達戦・CPU戦・手動処理つき）",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/engine-test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@tesseract.js-data/jpn": "1.0.0",
+    "tesseract.js": "7.0.0"
+  }
+}

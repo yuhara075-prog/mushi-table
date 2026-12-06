@@ -1,0 +1,13 @@
+# Render（無料プラン）にそのまま置くための設定
+services:
+  - type: web
+    name: mushi-table
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
